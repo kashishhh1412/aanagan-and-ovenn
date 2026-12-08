@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aangan &amp; Oven | Home — Ajmer Boutique Bakery</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Custom Illustrated Cursor (Desktop Only) -->
+    <div id="custom-cursor" class="custom-cursor" aria-hidden="true">
+        <svg class="cursor-icon-flower" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+            <circle cx="12" cy="12" r="2.2" fill="currentColor"></circle>
+            <path d="M12 3C14 6 14 8.5 12 10C10 8.5 10 6 12 3Z"></path>
+            <path d="M12 21C14 18 14 15.5 12 14C10 15.5 10 18 12 21Z"></path>
+            <path d="M3 12C6 10 8.5 10 10 12C8.5 14 6 14 3 12Z"></path>
+            <path d="M21 12C18 10 15.5 10 14 12C15.5 14 18 14 21 12Z"></path>
+        </svg>
+        <svg class="cursor-icon-door" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+            <path d="M6 21V11C6 7 9 4 12 2.5C15 4 18 7 18 11V21"></path>
+            <path d="M4 21H20"></path>
+            <circle cx="14.5" cy="13.5" r="1" fill="currentColor"></circle>
+        </svg>
+    </div>
+
+    <!-- Scene 1-3: Full-Screen Illustrated Courtyard Entrance -->
+    <section id="courtyard-entrance" class="courtyard-entrance" aria-label="Courtyard Entrance">
+        <img class="courtyard-entrance-bg" src="images/courtyard-hero.jpg" alt="Hand-painted sunlit Rajasthani courtyard with pink bougainvillea, carved wooden jharokha window, fountain, and arched wooden doorway">
+        <div class="courtyard-entrance-vignette" aria-hidden="true"></div>
+
+        <div class="courtyard-stage">
+            <div class="haveli-arch-frame courtyard-door-trigger">
+                <div class="haveli-doors-layer" aria-hidden="true">
+                    <div class="haveli-door-panel haveli-door-left">
+                        <div class="door-lattice"></div>
+                    </div>
+                    <div class="haveli-door-panel haveli-door-right">
+                        <div class="door-lattice"></div>
+                    </div>
+                </div>
+
+                <div class="haveli-arch-inner-border">
+                    <!-- Secondary Rajasthani Archway & Botanical Emblem -->
+                    <svg class="entrance-emblem" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                        <path d="M12 56V28C12 18 22 10 32 6C42 10 52 18 52 28V56"></path>
+                        <path d="M20 56V31C20 24 26 18 32 15C38 18 44 24 44 31V56"></path>
+                        <path d="M8 56H56"></path>
+                        <path d="M32 34C32 42 32 49 32 56"></path>
+                        <path d="M32 42C27 40 25 36 27 33C29 34 31 38 32 42Z"></path>
+                        <path d="M32 38C37 36 39 32 37 29C35 30 33 34 32 38Z"></path>
+                        <circle cx="32" cy="28" r="2.5"></circle>
+                    </svg>
+
+                    <p class="entrance-wordmark">Aangan &amp; Oven</p>
+                    <p class="handwritten entrance-handwritten">There's a little place we'd love to show you.</p>
+                    <p class="entrance-location">Ajmer, Rajasthan</p>
+
+                    <div class="entrance-actions">
+                        <button type="button" id="enter-courtyard-btn" class="btn-primary courtyard-door-trigger">Come on in</button>
+                        <button type="button" id="skip-courtyard-btn" class="btn-skip-entrance">Skip entrance and go straight to home</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sticky Navigation Bar -->
+    <header class="site-header">
+        <div class="container">
+            <nav class="navbar" aria-label="Main navigation">
+                <a class="brand-logo" href="index.html">
+                    <svg class="brand-arch-mark" viewBox="0 0 40 48" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+                        <path d="M6 44V20C6 12 13 6 20 3C27 6 34 12 34 20V44"></path>
+                        <path d="M12 44V23C12 17 16 12 20 10C24 12 28 17 28 23V44"></path>
+                        <path d="M4 44H36"></path>
+                        <circle cx="20" cy="21" r="2.2"></circle>
+                    </svg>
+                    <span class="brand-text-wrap">
+                        <span class="brand-name">Aangan &amp; Oven</span>
+                        <span class="brand-sub">Ajmer Courtyard Bakery</span>
+                    </span>
+                </a>
+
+                <div class="nav-controls">
+                    <a class="giftbox-nav-pill" href="menu.html#gift-box-builder" aria-label="View Gift Box">
+                        <span>Gift Box (<span id="header-box-count">0</span>)</span>
+                    </a>
+                    <button type="button" id="menu-toggle-btn" class="menu-toggle-btn" aria-expanded="false" aria-controls="nav-links">Menu</button>
+                </div>
+
+                <ul id="nav-links" class="nav-links">
+                    <li><a class="nav-link active" href="index.html">Home</a></li>
+                    <li><a class="nav-link" href="menu.html">The Menu</a></li>
+                    <li><a class="nav-link" href="story.html">Our Story</a></li>
+                    <li><a class="nav-link" href="moments.html">Made for Moments</a></li>
+                    <li><a class="nav-link" href="love-letters.html">Love Letters</a></li>
+                    <li><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Section 2: Welcome to Aangan & Oven -->
+        <section id="welcome-section" class="hero-courtyard-open">
+            <div class="container">
+                <div class="hero-grid">
+                    <div class="hero-copy">
+                        <span class="eyebrow">Ajmer, Rajasthan • Boutique Courtyard Kitchen</span>
+                        <h1>A little taste of coming home.</h1>
+                        <p class="lead-text">Inspired by old courtyards, made for new memories.</p>
+                        <p>Behind an old arched doorway, afternoon light falls across tiled fountains and warm ovens. Here, cakes, cookies, and fruit tarts are baked slowly for family tables, unannounced guests, and quiet Sunday evenings.</p>
+                        <div class="hero-actions">
+                            <a class="btn-primary" href="menu.html">Explore the Menu</a>
+                            <a class="btn-secondary" href="menu.html#gift-box-builder">Build a Gift Box</a>
+                            <button type="button" id="replay-door-btn" class="replay-door-btn">Replay courtyard entrance</button>
+                        </div>
+                    </div>
+
+                    <div class="arch-photo-frame">
+                        <img src="images/courtyard-hero.jpg" alt="Hand-painted sunlit courtyard in Ajmer with flowering magenta bougainvillea, jharokha window, fountain, and wooden door">
+                        <span class="arch-caption-tag">Afternoon light in our illustrated aangan</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: A Little About Us -->
+        <section class="section-block section-ivory reveal-item">
+            <div class="container">
+                <div class="editorial-split">
+                    <div class="soft-framed-photo">
+                        <img src="images/story-jharokha.jpg" alt="Illustrated woman reading quietly by a Rajasthani arched window with a mug of chai, books, and botanical greenery" loading="lazy">
+                    </div>
+
+                    <div>
+                        <span class="eyebrow">A Little About Us</span>
+                        <h2>Where the courtyard was never just a courtyard.</h2>
+                        <p>Growing up in Ajmer, our founder spent her childhood in a home where afternoon sunlight fell through carved wooden windows, chai drifted through the air, and there was always something baking in the kitchen.</p>
+                        <blockquote class="quote-callout">"We may bake in an oven, but our heart will always belong to the aangan."</blockquote>
+                        <p>What began as small cakes and cookies for family gatherings now lives inside Aangan &amp; Oven—keeping the tradition of making room for one more person at the table.</p>
+                        <a class="btn-secondary" href="story.html">Read our story</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4: The Little Menu (All 6 Signature Products) -->
+        <section class="section-block reveal-item">
+            <div class="container">
+                <div class="section-header-center">
+                    <span class="eyebrow">The Little Menu</span>
+                    <h2>Six small-batch bakes from our kitchen</h2>
+                    <p>We keep our menu purposefully small—only six signature desserts crafted around fragrant Indian botanicals, browned butter, and seasonal fruit.</p>
+                    <div class="floral-divider" aria-hidden="true">
+                        <span class="floral-divider-line"></span>
+                        <svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <circle cx="14" cy="14" r="2.4"></circle>
+                            <path d="M14 4C16 8 16 10 14 11.5C12 10 12 8 14 4Z"></path>
+                            <path d="M14 24C16 20 16 18 14 16.5C12 18 12 20 14 24Z"></path>
+                            <path d="M4 14C8 12 10 12 11.5 14C10 16 8 16 4 14Z"></path>
+                            <path d="M24 14C20 12 18 12 16.5 14C18 16 20 16 24 14Z"></path>
+                        </svg>
+                        <span class="floral-divider-line"></span>
+                    </div>
+                </div>
+
+                <div class="menu-grid">
+                    <article class="product-card">
+                        <div class="product-media">
+                            <img src="images/product-gulabi-garden.jpg" alt="Gulabi Garden rose and pistachio mini cake decorated with rose petals" loading="lazy">
+                            <p class="product-hover-note">Scented with Pushkar rosewater and crushed green pistachios.</p>
+                        </div>
+                        <div class="product-body">
+                            <div class="product-meta-row">
+                                <h3>GULABI GARDEN</h3>
+                                <span class="product-price">Rs. 480</span>
+                            </div>
+                            <p>Rose and pistachio mini cake crowned with delicate petals.</p>
+                            <div class="product-actions">
+                                <a class="btn-secondary btn-small" href="menu.html">See on Menu</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-media">
+                            <img src="images/product-chai-crumbles.jpg" alt="Chai-Time Crumbles cardamom brown butter cookies on a ceramic plate" loading="lazy">
+                            <p class="product-hover-note">Made for slow 5 PM chai in the courtyard.</p>
+                        </div>
+                        <div class="product-body">
+                            <div class="product-meta-row">
+                                <h3>CHAI-TIME CRUMBLES</h3>
+                                <span class="product-price">Rs. 360</span>
+                            </div>
+                            <p>Cardamom brown butter cookies with a warm caramel drizzle.</p>
+                            <div class="product-actions">
+                                <a class="btn-secondary btn-small" href="menu.html">See on Menu</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-media">
+                            <img src="images/product-sunday-brownie.jpg" alt="The Sunday Brownie rich chocolate hazelnut brownies stacked on stoneware" loading="lazy">
+                            <p class="product-hover-note">Crackly top, fudgy center, toasted hazelnuts in every bite.</p>
+                        </div>
+                        <div class="product-body">
+                            <div class="product-meta-row">
+                                <h3>THE SUNDAY BROWNIE</h3>
+                                <span class="product-price">Rs. 290</span>
+                            </div>
+                            <p>Rich chocolate hazelnut brownie baked for lazy afternoons.</p>
+                            <div class="product-actions">
+                                <a class="btn-secondary btn-small" href="menu.html">See on Menu</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-media">
+                            <img src="images/product-blueberry-daydream.jpg" alt="Blueberry Daydream cake topped with fresh blueberries and tiny flowers" loading="lazy">
+                            <p class="product-hover-note">Light as courtyard sunlight through old wooden shutters.</p>
+                        </div>
+                        <div class="product-body">
+                            <div class="product-meta-row">
+                                <h3>BLUEBERRY DAYDREAM</h3>
+                                <span class="product-price">Rs. 520</span>
+                            </div>
+                            <p>Soft blueberry cake layered with pillowy cream and berries.</p>
+                            <div class="product-actions">
+                                <a class="btn-secondary btn-small" href="menu.html">See on Menu</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-media">
+                            <img src="images/product-little-noor.jpg" alt="Little Noor golden saffron and almond milk cake with pistachios and rose petals" loading="lazy">
+                            <p class="product-hover-note">Warm saffron threads steeped in milk, just like festive evenings.</p>
+                        </div>
+                        <div class="product-body">
+                            <div class="product-meta-row">
+                                <h3>LITTLE NOOR</h3>
+                                <span class="product-price">Rs. 450</span>
+                            </div>
+                            <p>Saffron and almond milk cake glazed with fragrant syrup.</p>
+                            <div class="product-actions">
+                                <a class="btn-secondary btn-small" href="menu.html">See on Menu</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-media">
+                            <img src="images/product-jamun-tart.jpg" alt="The Jamun Tart with purple jamun filling and whipped vanilla cream" loading="lazy">
+                            <p class="product-hover-note">Tart monsoon jamun meets soft vanilla bean cream.</p>
+                        </div>
+                        <div class="product-body">
+                            <div class="product-meta-row">
+                                <h3>THE JAMUN TART</h3>
+                                <span class="product-price">Rs. 410</span>
+                            </div>
+                            <p>Jamun and vanilla cream tart in a crisp dark pastry shell.</p>
+                            <div class="product-actions">
+                                <a class="btn-secondary btn-small" href="menu.html">See on Menu</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="section-header-center">
+                    <div class="hero-actions actions-centered">
+                        <a class="btn-primary" href="menu.html">Explore the menu</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gift Box Feature Preview -->
+        <section class="section-block section-ivory reveal-item">
+            <div class="container">
+                <div class="editorial-split editorial-split-reverse">
+                    <div>
+                        <span class="eyebrow">Keepsake Gifting</span>
+                        <h2>Fill an illustrated bakery gift box.</h2>
+                        <p>Choose up to six treats from our signature menu, watch your keepsake box fill up treat by treat, and tuck in a handwritten card for someone special.</p>
+                        <p class="handwritten">Tied with old-rose ribbon &amp; dried marigold sprigs.</p>
+                        <a class="btn-primary" href="menu.html#gift-box-builder">Open the Gift-Box Builder</a>
+                    </div>
+
+                    <div class="soft-framed-photo">
+                        <img src="images/gift-box-illustrated.jpg" alt="Hand-painted watercolor illustration of an open cream bakery gift box with terracotta lid and silk ribbon" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 5: Made for Moments -->
+        <section class="section-block reveal-item">
+            <div class="container">
+                <div class="editorial-split">
+                    <div class="soft-framed-photo">
+                        <img src="images/teacups-gathering.jpg" alt="Illustrated henna-painted hands clinking teacups under an Indian archway with crescent moon and floral border" loading="lazy">
+                    </div>
+
+                    <div>
+                        <span class="eyebrow">Made for Moments</span>
+                        <h2>For tables that always welcome one more chair.</h2>
+                        <p>Whether it is a quiet birthday, an afternoon gathering over chai, a thoughtful gift across Ajmer, or a Sunday simply marked "just because", every bake finds its occasion.</p>
+                        <ul>
+                            <li>Birthdays &amp; Little Celebrations</li>
+                            <li>Thoughtful Gifting &amp; Handwritten Boxes</li>
+                            <li>Afternoon Gatherings &amp; Chai Tables</li>
+                            <li>Anniversaries &amp; Special Days</li>
+                            <li>Just Because</li>
+                        </ul>
+                        <a class="btn-secondary" href="moments.html">Discover by occasion</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 6: Love Letters Preview -->
+        <section class="section-block section-ivory reveal-item">
+            <div class="container">
+                <div class="editorial-split editorial-split-reverse">
+                    <div>
+                        <span class="eyebrow">Love Letters</span>
+                        <h2>Postcards &amp; notes tucked inside an old drawer.</h2>
+                        <p>Step inside our collection of kitchen notebooks, stories behind our recipes, seasonal letters, and handwritten postcards kept like pressed flowers between pages.</p>
+                        <a class="btn-secondary" href="love-letters.html">Read our little love letters</a>
+                    </div>
+
+                    <div class="soft-framed-photo">
+                        <img src="images/love-letters-table.jpg" alt="Hand-painted watercolor flat-lay of wax-sealed parchment envelopes, brass teacup, pressed rosebuds, and marigolds" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 7: Closing Courtyard -->
+        <section class="closing-courtyard-section reveal-item">
+            <div class="container">
+                <div class="editorial-split">
+                    <div class="arch-photo-frame">
+                        <img src="images/pink-arch-lanterns.jpg" alt="Hand-painted pink arched haveli doorway glowing with warm brass lanterns and chandelier" loading="lazy">
+                    </div>
+
+                    <div>
+                        <span class="eyebrow">Until We Meet in Ajmer</span>
+                        <h2>There's always room for one more at our aangan.</h2>
+                        <p>Have a celebration coming up, a question about our six bakes, or simply want to say hello? Our little doorway is always open for enquiries.</p>
+                        <a class="btn-primary" href="contact.html">Come say hello</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h3>Aangan &amp; Oven</h3>
+                    <p class="handwritten footer-tagline">A little taste of coming home.</p>
+                    <p>An illustrated boutique bakery concept inspired by old Rajasthani courtyards in Ajmer, Rajasthan, India.</p>
+                </div>
+
+                <div>
+                    <h4>Explore the Haveli</h4>
+                    <ul class="footer-links-list">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="menu.html">The Menu (6 Signature Bakes)</a></li>
+                        <li><a href="menu.html#gift-box-builder">Gift-Box Builder</a></li>
+                        <li><a href="story.html">Our Story</a></li>
+                        <li><a href="moments.html">Made for Moments</a></li>
+                        <li><a href="love-letters.html">Love Letters</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4>Find Us</h4>
+                    <p>Opposite Railway Station,<br>Ajmer, Rajasthan, India</p>
+                    <p>Phone / WhatsApp: <a href="tel:+918107668695">8107668695</a></p>
+                    <p><a href="contact.html">Contact &amp; Enquiry Page</a></p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <span>Aangan &amp; Oven • Opposite Railway Station, Ajmer, Rajasthan</span>
+                <span>Small-Batch Courtyard Kitchen • Enquiries: 8107668695</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
